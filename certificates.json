@@ -19,7 +19,7 @@
     "id": 3,
     "title": "Certiport Database Certification",
     "issuer": "Certiport",
-    "date": "2025",
+    "date": "2024",
     "category": "certification",
     "image": "images/Certifications/Certiport_Database.jpg"
   },
@@ -27,7 +27,7 @@
     "id": 4,
     "title": "EastWest CAIP Certification",
     "issuer": "EastWest Bank",
-    "date": "2025",
+    "date": "2026",
     "category": "certification",
     "image": "images/Certifications/EastWest_CAIP.jpg"
   }
