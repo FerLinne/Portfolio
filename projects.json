@@ -39,5 +39,22 @@
       "images/Projects/HerbaScan/LowConfidence_Screen.png",
       "images/Projects/HerbaScan/UnIdentified_Herb.png"
     ]
-  }
+  },
+  {
+  "id": 3,
+  "title": "Trace",
+  "description": "A data engineering project that extracts simulated Philippine personal finance data, cleans and validates it with pandas, and loads it into a MySQL data warehouse designed as a star schema. I built the full pipeline, including the fact and dimension tables, the SQL views for monthly, quarterly, and category-level analysis, and a Streamlit dashboard with interactive Plotly charts.",
+  "tags": ["Python", "pandas", "SQL", "MySQL", "SQLAlchemy", "Streamlit", "Plotly"],
+  "badge": "ds",
+  "badge2": "ETL · Data Warehouse",
+  "link": "https://github.com/FerLinne/Trace",
+  "status": "Completed",
+  "type": "Personal",
+  "year": "2026",
+  "images": [
+    "images/Projects/Trace/UpperPage.png",
+    "images/Projects/Trace/Graphs.png",
+    "images/Projects/Trace/Records.png"
+  ]
+ }
 ]
